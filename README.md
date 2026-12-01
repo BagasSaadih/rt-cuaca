@@ -19,4 +19,4 @@ Aplikasi web pemantau cuaca *real-time* dan prakiraan 3 hari ke depan dengan ant
 ## 🚀 Cara Menjalankan Secara Lokal
 1. Clone repositori ini:
    ```bash
-   git clone [https://github.com/username/rt-cuaca.git](https://github.com/username/rt-cuaca.git)
+   git clone [https://github.com/BagasSaadih/rt-cuaca.git]
