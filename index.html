@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RT CUACA - Realtime Weather App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-mode="night">
+    <main class="weather-card" data-mode="night">
+      <div class="sun"></div>
+      <div class="moon"></div>
+
+      <form id="search-form" class="search-bar">
+        <input
+          type="text"
+          id="city-input"
+          placeholder="Cari Kota (cth: Bandung)..."
+          autocomplete="off"
+          required
+        />
+        <button type="submit" title="Cari Kota" aria-label="Cari Kota">
+          🔍
+        </button>
+        <button
+          type="button"
+          id="geo-btn"
+          title="Gunakan Lokasi Saya"
+          aria-label="Gunakan Lokasi Saya"
+        >
+          📍
+        </button>
+      </form>
+
+      <div id="recent-cities" class="recent-cities"></div>
+
+      <div id="loading" class="status-box hidden">Memuat data cuaca...</div>
+      <div id="error-message" class="status-box error hidden"></div>
+
+      <div id="weather-content">
+        <div class="weather-top">
+          <h1 class="city">Jakarta</h1>
+          <div class="date">--</div>
+          <div class="details-top">
+            <div class="humidity">💧 --%</div>
+            <div class="wind">💨 -- km/h</div>
+          </div>
+        </div>
+
+        <div class="weather-center">
+          <div class="weather-icon">🌡️</div>
+          <div class="temperature">-- °C</div>
+          <div class="condition-text">--</div>
+        </div>
+
+        <div class="forecast-section">
+          <p class="forecast-title">Prakiraan 3 Hari</p>
+          <div id="forecast" class="forecast-grid"></div>
+        </div>
+      </div>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
