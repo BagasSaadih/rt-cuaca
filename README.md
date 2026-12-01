@@ -2,7 +2,7 @@
 
 Aplikasi web pemantau cuaca *real-time* dan prakiraan 3 hari ke depan dengan antarmuka adaptif siang/malam serta arsitektur *serverless proxy* untuk mengamankan kredensial API.
 
-🔗 **Live Demo:** [Masukkan URL .vercel.app Anda di sini]
+🔗 **Live Demo:** [[https://rt-cuaca.vercel.app/](https://rt-cuaca.vercel.app/)]
 
 ## ✨ Fitur Utama
 - **Real-Time Weather & 3-Day Forecast:** Menampilkan suhu aktual, kelembapan udara, kecepatan angin, kondisi cuaca, serta rentang suhu maksimum/minimum untuk 3 hari ke depan.
